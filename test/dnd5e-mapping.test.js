@@ -3,7 +3,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const { readPdfFields } = require('../src/pdf-fields');
-const { buildMapping } = require('../src/mapping');
+const { buildMapping } = require('../src/dnd5e/mapping');
 
 const FIXTURE = path.join(__dirname, 'fixtures', 'ficha-exemplo.pdf');
 
@@ -86,4 +86,13 @@ test('nao gera instrucoes de spellcasting', async () => {
   const instrucoes = buildMapping(campos);
   const attrsDeSpell = instrucoes.filter((i) => i.attr.includes('spell'));
   assert.deepEqual(attrsDeSpell, []);
+});
+
+test('campo de texto vazio no PDF nao gera instrucao (nao apaga dado no Roll20)', () => {
+  const instrucoes = buildMapping({ CharacterName: 'Vau', Backstory: '', Treasure: '   ', Age: '30' });
+  const attrs = instrucoes.map((i) => i.attr);
+  assert.ok(attrs.includes('character_name'));
+  assert.ok(attrs.includes('age'));
+  assert.ok(!attrs.includes('character_backstory'));
+  assert.ok(!attrs.includes('treasure'));
 });

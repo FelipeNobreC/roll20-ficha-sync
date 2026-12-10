@@ -1,0 +1,87 @@
+{
+  "nome": "Darin Voss",
+  "jogador": "Felipe",
+  "raca": "Kliren",
+  "origem": "Ferreiro Militar",
+  "classe": "Inventor",
+  "nivel": 5,
+  "divindade": "Dorgan · Leal e Neutro",
+  "atributos": { "for": 2, "des": -1, "con": 2, "int": 6, "sab": -1, "car": 0 },
+  "pv": { "max": 34 },
+  "pm": { "max": 20 },
+  "tamanho": "Médio",
+  "deslocamento": "9m",
+  "ts": 0,
+  "defesa": { "somaAtributo": false, "atributo": "Int", "outros": 9, "total": 29 },
+  "armadura": { "nome": "Aureon (loriga segmentada superior)", "defesa": 10, "penalidade": 0 },
+  "escudo": null,
+  "pericias": {
+    "atletismo": { "treinada": true },
+    "conhecimento": { "treinada": true },
+    "diplomacia": { "treinada": true },
+    "fortitude": { "treinada": true },
+    "guerra": { "treinada": true },
+    "intimidacao": { "treinada": true },
+    "investigacao": { "treinada": true },
+    "luta": { "treinada": true, "atributo": "Int" },
+    "misticismo": { "treinada": true },
+    "nobreza": { "treinada": true },
+    "oficio": { "nome": "Engenhoqueiro", "treinada": true, "outros": 2 },
+    "oficio2": { "nome": "Armeiro", "treinada": true },
+    "vontade": { "treinada": true }
+  },
+  "periciasExtras": [
+    { "nome": "Ofício (artesão)", "atributo": "Int", "treinada": true, "outros": 0 }
+  ],
+  "totaisEsperados": {
+    "acrobacia": 1, "adestramento": 2, "atletismo": 6, "atuacao": 2, "cavalgar": 1, "conhecimento": 10,
+    "cura": 1, "diplomacia": 4, "enganacao": 2, "fortitude": 6, "furtividade": 1, "guerra": 10,
+    "iniciativa": 1, "intimidacao": 4, "intuicao": 1, "investigacao": 10, "jogatina": 2, "luta": 10,
+    "misticismo": 10, "nobreza": 10, "oficio": 12, "oficio2": 10, "percepcao": 1, "pontaria": 1,
+    "reflexos": 1, "sobrevivencia": 1, "vontade": 3
+  },
+  "ataques": [
+    { "nome": "Marreta", "bonus": "+10", "dano": "3d4+8", "critico": "x2", "tipo": "Impacto", "alcance": "Corpo a corpo" },
+    { "nome": "Martelo leve", "bonus": "+10", "dano": "1d4+8", "critico": "x4", "tipo": "Impacto", "alcance": "Corpo a corpo; arremesso curto" },
+    { "nome": "Siroco (engenhoca)", "bonus": "Ref. 18", "dano": "3d6", "critico": "-", "tipo": "Corte", "alcance": "Curto (9 m)" }
+  ],
+  "magia": { "atributo": "Int", "cd": 18 },
+  "proficiencias": "Armas simples, marciais corpo a corpo (Armeiro) e de fogo (Vanguardista). Armaduras leves, pesadas e escudos (Couraceiro). Idiomas: Comum; entende qualquer texto ou criatura tocada (Voz da Civilização).",
+  "habilidadesRacaOrigem": [
+    { "nome": "Engenhosidade", "partes": ["1 PM", "Livre", "Kliren + Inventor"], "descricao": "Soma Int (+6) em um teste de perícia. Não vale para ataque." },
+    { "nome": "Híbrido · Vanguardista", "partes": ["Kliren"], "descricao": "+1 perícia treinada. Proficiência com armas de fogo; +2 em Ofício (engenhoqueiro)." },
+    { "nome": "Ossos Frágeis", "partes": ["Kliren"], "descricao": "Sofre +1 de dano por dado de dano de impacto (inclui queda)." },
+    { "nome": "Ferreiro Militar", "partes": ["Origem"], "descricao": "Treinado em Ofício (armeiro); +2 em rolagens de dano com martelos e marretas." }
+  ],
+  "habilidadesClassePoderes": [
+    { "nome": "Protótipo", "partes": ["Inventor 1"], "descricao": "Um item superior de até T$ 500 (ou 10 itens alquímicos). Ainda não escolhido." },
+    { "nome": "Fabricar Item Superior", "partes": ["Inventor 2 e 5"], "descricao": "Fabrica itens com até 2 melhorias. O Aureon pode ter 2 melhorias sem custo." },
+    { "nome": "Comerciante", "partes": ["Inventor 3"], "descricao": "Vende itens 10% mais caro (não acumula com barganha)." },
+    { "nome": "Couraceiro", "partes": ["Poder de Inventor"], "descricao": "Proficiência com armaduras pesadas e escudos. Com armadura, pode usar Int em vez de Des na Defesa." },
+    { "nome": "Engenhoqueiro", "partes": ["Poder de Inventor"], "descricao": "Fabrica e ativa engenhocas (até 6)." },
+    { "nome": "Armeiro", "partes": ["Poder de Inventor"], "descricao": "Proficiência com armas marciais corpo a corpo. Usa Int em vez de For no ataque e no dano corpo a corpo." },
+    { "nome": "Sangue de Ferro", "partes": ["3 PM", "Poder concedido", "Dorgan"], "descricao": "+2 nas rolagens de dano e redução de dano 5 até o fim da cena." },
+    { "nome": "Voz da Civilização", "partes": ["Sempre ativo", "Poder concedido", "Dorgan"], "descricao": "Efeito permanente de Compreensão: entende textos e se comunica com criaturas tocadas. Movimento: ouve pensamentos de quem tocar (Vontade anula)." }
+  ],
+  "magias": [
+    { "nome": "Imagem Espelhada (engenhoca)", "partes": ["Arcana 1", "Engenhoca", "Pronta"], "execucao": "Padrão", "alcance": "Pessoal", "duracao": "Cena", "resistencia": "—", "descricao": "3 cópias: +6 Defesa; cada erro destrói uma (-2). Ativação CD 16. +2 PM: +1 cópia (+2 Defesa), pode repetir." },
+    { "nome": "Escudo da Fé (engenhoca)", "partes": ["Divina 1", "Engenhoca", "Pronta"], "execucao": "Padrão", "alcance": "Toque", "duracao": "Cena (com +1 PM)", "resistencia": "—", "descricao": "+2 Defesa. Use sempre o +1 PM (toque, cena). +1 PM: camuflagem leve à distância. +2 PM: +1 Defesa." },
+    { "nome": "Armadura Arcana (engenhoca)", "partes": ["Arcana 1", "Engenhoca", "Pronta"], "execucao": "Padrão", "alcance": "Pessoal", "duracao": "Cena", "resistencia": "—", "descricao": "+5 Defesa. Não acumula com bônus de armadura (confirmar com o mestre). +2 PM: duração de um dia." },
+    { "nome": "Concentração de Combate (engenhoca)", "partes": ["Arcana 1", "Engenhoca", "Pronta"], "execucao": "Padrão", "alcance": "Pessoal", "duracao": "1 rodada", "resistencia": "—", "descricao": "Rola dois d20 no ataque e usa o melhor. Só vale fora do seu turno até o 6º nível." },
+    { "nome": "Execução de Thwor (engenhoca)", "partes": ["Divina 1", "Engenhoca", "Pronta"], "execucao": "Padrão", "alcance": "Curto", "duracao": "1 rodada", "resistencia": "Vontade anula (CD 18)", "descricao": "Humanoide com medo: seu próximo acerto nele vira crítico (marreta 6d4+8)." },
+    { "nome": "Siroco de Azgher (engenhoca)", "partes": ["Divina 1", "Engenhoca", "Fabricar"], "execucao": "Padrão", "alcance": "Curto (9 m)", "duracao": "Instantânea", "resistencia": "Reflexos metade (CD 18)", "descricao": "3d6 corte sem armadura, 2d6 leve, 1d6 pesada. +1 PM: +1d6. Ainda não fabricada: T$ 100, 1 semana, CD 21." }
+  ],
+  "equipamento": [
+    { "nome": "Aureon (loriga segmentada superior)", "qtd": 1, "espacos": 5 },
+    { "nome": "Marreta", "qtd": 1, "espacos": 2 },
+    { "nome": "Martelo leve", "qtd": 1, "espacos": 1 },
+    { "nome": "Instrumentos de armeiro", "qtd": 1, "espacos": 1 },
+    { "nome": "Instrumentos de engenhoqueiro", "qtd": 1, "espacos": 1 },
+    { "nome": "Tomos: gravidade, a lua e os astros", "qtd": 3, "espacos": 0 },
+    { "nome": "Engenhocas", "qtd": 5, "espacos": 5 }
+  ],
+  "carga": { "total": 15, "maxima": 14 },
+  "descricao": "",
+  "anotacoes": "Perícia extra: Ofício (artesão) [Int · treinada · outros 0]\nEngenhocas (6/6): ativar com ação padrão, CD 16 + PM de aprimoramentos (Ofício engenhoqueiro +12). Efeito básico não gasta PM. Falha: enguiça, 1 h de conserto; cada nova ativação no dia CD +5. Aprimoramentos até 6 PM. Engenhoca: Def 15, PV 17, RD 5.\nAureon (armadura mecatrônica): NT 1, durabilidade 24, RD 1. XP do mecha 129/120 (NT 2 pronto para instalar). Próximo: Conector de Engenhoca (T$ 600, 6 h).\nDevoção (Dorgan): não destruir criações alheias sem motivo; transmitir conhecimento; não pegar atalhos na obra; proteger construções e invenções. Violar: perde todos os PM até o dia seguinte.\nPendências com o mestre: Defesa 29 (pelo livro 18), penalidade de armadura, Armadura Arcana, +3 com martelo de guerra.",
+  "observacao": "Carga 15/14: sobrecarregado (pen. -5, desloc. -3 m)"
+}

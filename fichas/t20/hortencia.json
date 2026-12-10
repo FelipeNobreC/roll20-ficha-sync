@@ -1,0 +1,75 @@
+{
+  "nome": "Hortência Primaveral",
+  "jogador": "Felipe",
+  "raca": "Dahllan",
+  "origem": "Curandeira",
+  "classe": "Druida",
+  "nivel": 3,
+  "divindade": "Allihanna",
+  "atributos": { "for": -1, "des": 2, "con": 2, "int": -1, "sab": 6, "car": 1 },
+  "pv": { "max": 30 },
+  "pm": { "max": 21 },
+  "tamanho": "Médio",
+  "deslocamento": "9m",
+  "ts": 500,
+  "defesa": { "somaAtributo": true, "atributo": "Des", "outros": 0, "total": 17 },
+  "armadura": { "nome": "Gibão de peles (leve, sem metal)", "defesa": 4, "penalidade": 3 },
+  "escudo": { "nome": "Escudo leve (madeira)", "defesa": 1, "penalidade": 1 },
+  "pericias": {
+    "adestramento": { "outros": 2 },
+    "cura": { "treinada": true },
+    "intuicao": { "treinada": true },
+    "percepcao": { "treinada": true },
+    "religiao": { "treinada": true },
+    "sobrevivencia": { "treinada": true },
+    "vontade": { "treinada": true }
+  },
+  "totaisEsperados": {
+    "acrobacia": -1, "adestramento": 4, "atletismo": 0, "atuacao": 2, "cavalgar": 3, "cura": 9,
+    "diplomacia": 2, "enganacao": 2, "fortitude": 3, "furtividade": -1, "iniciativa": 3,
+    "intimidacao": 2, "intuicao": 9, "investigacao": 0, "luta": 0, "percepcao": 9, "pontaria": 3,
+    "reflexos": 3, "religiao": 9, "sobrevivencia": 9, "vontade": 9
+  },
+  "ataques": [
+    { "nome": "Clava", "bonus": "+0", "dano": "1d6-1", "critico": "x2", "tipo": "Impacto", "alcance": "Corpo a corpo" },
+    { "nome": "Curar Ferimentos (truque)", "bonus": "Vont. 18", "dano": "1d8 luz", "critico": "-", "tipo": "Luz", "alcance": "Só morto-vivo" }
+  ],
+  "magia": { "atributo": "Sab", "cd": 18 },
+  "proficiencias": "Armas simples. Armaduras leves e escudos (sem metal). Idiomas: Comum; fala com animais (Voz da Natureza).",
+  "habilidadesRacaOrigem": [
+    { "nome": "Amiga das Plantas", "partes": ["Dahllan"], "descricao": "Lança Controlar Plantas (atributo-chave Sab)." },
+    { "nome": "Armadura de Allihanna", "partes": ["1 PM", "Movimento", "Dahllan"], "descricao": "Pele de casca de árvore: +2 na Defesa até o fim da cena." },
+    { "nome": "Empatia Selvagem", "partes": ["Dahllan + Druida"], "descricao": "Comunica-se com animais por gestos e sons; usa Adestramento para mudar a atitude deles. Recebida duas vezes: +2 em Adestramento." },
+    { "nome": "Medicina", "partes": ["Completa", "Curandeira"], "descricao": "Cura (+9) CD 15: recupera 1d6 PV, +1d6 a cada 5 acima da CD. 1x/dia por criatura. Não gasta PM." },
+    { "nome": "Médico de Campo", "partes": ["Curandeira"], "descricao": "Soma Sab (+6) aos PV recuperados por habilidades e itens mundanos." }
+  ],
+  "habilidadesClassePoderes": [
+    { "nome": "Devoto Fiel", "partes": ["Druida 1"], "descricao": "Devota de Allihanna com 2 poderes concedidos." },
+    { "nome": "Magias", "partes": ["Druida 1"], "descricao": "Magias divinas de 1º círculo (2º no 6º nível). Aprende 1 magia nova a cada nível par." },
+    { "nome": "Caminho dos Ermos", "partes": ["Druida 2"], "descricao": "Atravessa terreno difícil natural sem perder deslocamento; CD para rastreá-la +10." },
+    { "nome": "Xamã Místico", "partes": ["Poder", "Heróis de Arton"], "descricao": "+1 PM por nível de druida (já somado), 4ª escola de magia (Convocação) e +1 na CD das magias. Não pode pegar Forma Selvagem." },
+    { "nome": "Raízes de Abrigo", "partes": ["1 PM", "Movimento", "Poder homebrew"], "descricao": "Um aliado em alcance curto recebe +2 na Defesa e +2 em Reflexos até o início do seu próximo turno. Precisa do OK do mestre." },
+    { "nome": "Dedo Verde", "partes": ["Poder concedido", "Allihanna"], "descricao": "Controlar Plantas aprendida de novo: custo -1 PM (mínimo 1 PM; vale nos aprimoramentos)." },
+    { "nome": "Voz da Natureza", "partes": ["Poder concedido", "Allihanna"], "descricao": "Fala com animais (como Voz Divina) e lança Acalmar Animal, só contra animais." }
+  ],
+  "magias": [
+    { "nome": "Curar Ferimentos", "partes": ["Divina 1", "Evocação", "1 PM"], "execucao": "Padrão", "alcance": "Toque", "duracao": "Instantânea", "resistencia": "—", "descricao": "Recupera 2d8+2 PV. Truque (0 PM): 1d8 de luz em 1 morto-vivo (Vontade metade). +1 PM: +1d8+1. +2 PM: alcance curto. +2 PM: remove fadiga." },
+    { "nome": "Bênção", "partes": ["Divina 1", "Encantamento", "1 PM"], "execucao": "Padrão", "alcance": "Curto", "duracao": "Cena", "resistencia": "—", "descricao": "Aliados em alcance curto: +1 em ataque e dano pela cena. Anula Perdição. +1 PM: preserva 1 cadáver por 1 semana." },
+    { "nome": "Escudo da Fé", "partes": ["Divina 1", "Abjuração", "1 PM"], "execucao": "Reação", "alcance": "Curto", "duracao": "1 turno", "resistencia": "—", "descricao": "Aliado atacado recebe +2 na Defesa. +1 PM: padrão, toque, cena. +1 PM: camuflagem leve à distância. +2 PM: +1 Defesa." },
+    { "nome": "Controlar Plantas", "partes": ["Divina 1", "Transmutação", "1 PM"], "execucao": "Padrão", "alcance": "Curto", "area": "Quadrado 9 m", "resistencia": "Reflexos anula (CD 18)", "descricao": "Só com vegetação. Quem falhar fica enredado; área vira terreno difícil. +1 PM: também imóveis. Dedo Verde: aprimoramentos -1 PM." },
+    { "nome": "Acalmar Animal", "partes": ["Divina 1", "Encantamento", "1 PM"], "execucao": "Padrão", "alcance": "Curto", "duracao": "Cena", "resistencia": "Vontade anula (CD 18)", "descricao": "Um animal fica prestativo: +10 em Adestramento e Diplomacia com ele. Ação hostil desfaz. +1 PM: alcance médio." }
+  ],
+  "equipamento": [
+    { "nome": "Gibão de peles", "qtd": 1, "espacos": 2 },
+    { "nome": "Escudo leve de madeira", "qtd": 1, "espacos": 1 },
+    { "nome": "Clava", "qtd": 1, "espacos": 1 },
+    { "nome": "Maleta de medicamentos (origem)", "qtd": 1, "espacos": 1 },
+    { "nome": "Bálsamo restaurador (2d4+6 PV, ação completa)", "qtd": 2, "espacos": 1 },
+    { "nome": "Essência de mana (1d4 PM, ação padrão)", "qtd": 2, "espacos": 1 },
+    { "nome": "Mochila, saco de dormir, traje de viajante", "qtd": 1, "espacos": 1 }
+  ],
+  "carga": { "total": 8, "maxima": 8 },
+  "descricao": "Cabelo de folhas que mudam de cor com as estações (hortênsias azuis e rosas na primavera), olhos verdes brilhantes, pele que vira casca quando se protege.",
+  "anotacoes": "Devoção (Allihanna): não pode usar armaduras ou escudos de metal. Arma preferida: bordão. Canaliza energia positiva. Violar a obrigação: perde todos os PM até o dia seguinte.\nRegra da casa: a restrição de descanso (não recuperar PV/PM em lugares maiores que uma aldeia) foi removida. Precisa do OK do mestre.\nArmadura de Allihanna ativa: Defesa 19 pela cena.\nPróxima magia (4º nível): Proteção Divina, Caminhos da Natureza ou Santuário.\nT$ 500 (T$ 600 do 3º nível, menos T$ 100 nas essências).",
+  "observacao": "Carga 8/8 (10 + 2×For)"
+}

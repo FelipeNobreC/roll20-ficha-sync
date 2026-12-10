@@ -29,3 +29,16 @@ test('rejeita config sem characterUrl', () => {
   const caminho = escreverConfigTemp({});
   assert.throws(() => loadConfig(caminho), /characterUrl/);
 });
+
+const { validarUrlPersonagem, resolverUrlPersonagem } = require('../src/config');
+
+test('--url tem prioridade sobre o config.json (que nem precisa existir)', () => {
+  const url = 'https://app.roll20.net/campaigns/characters/abc123';
+  assert.equal(resolverUrlPersonagem({ url, caminhoConfig: '/nao/existe.json' }), url);
+});
+
+test('recusa URL que nao e do Roll20 ou ainda e a de exemplo', () => {
+  assert.throws(() => validarUrlPersonagem('https://exemplo.com/x'), /Roll20/);
+  assert.throws(() => validarUrlPersonagem('https://app.roll20.net/campaigns/characters/SEU_ID_AQUI'), /exemplo/);
+  assert.throws(() => validarUrlPersonagem('nao e url'), /inválida/);
+});

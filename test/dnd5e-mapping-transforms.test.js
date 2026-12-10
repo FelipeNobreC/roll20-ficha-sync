@@ -7,7 +7,7 @@ const {
   parseInspiracao,
   parseBonusAtaque,
   parseDano,
-} = require('../src/mapping-transforms');
+} = require('../src/dnd5e/mapping-transforms');
 
 test('parseClassLevel separa classe, nivel e subclasse', () => {
   assert.deepEqual(
