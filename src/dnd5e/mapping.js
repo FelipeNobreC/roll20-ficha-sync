@@ -105,9 +105,13 @@ const ARMAS = [
 function buildMapping(pdfFields) {
   const instrucoes = [];
 
+  // Campo de texto vazio no PDF NAO vira instrucao: escrever '' apagaria o
+  // que ja esta preenchido no Roll20 (ex.: PDF sem "Backstory" zerava a
+  // historia que o jogador escreveu direto na ficha online).
   for (const [campoPdf, attr] of CAMPOS_DIRETOS_TEXTO) {
-    if (campoPdf in pdfFields) {
-      instrucoes.push({ attr, tipo: 'text', valor: String(pdfFields[campoPdf] ?? '') });
+    const valor = String(pdfFields[campoPdf] ?? '');
+    if (valor.trim()) {
+      instrucoes.push({ attr, tipo: 'text', valor });
     }
   }
 
